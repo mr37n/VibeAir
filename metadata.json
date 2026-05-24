@@ -1,0 +1,6 @@
+{
+  "name": "VibeAir",
+  "description": "An environmental hardware and air quality intelligence monitoring grid with safe levels monitoring and sensor calibration.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
